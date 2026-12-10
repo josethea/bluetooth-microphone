@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth Microphone</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Live microphone</string>
+    <string name="notification_channel_description">Shown while your voice is streaming to a Bluetooth speaker.</string>
+    <string name="notification_title">Microphone is live</string>
+    <string name="notification_text">Your voice is streaming to the Bluetooth speaker. Tap Stop to end.</string>
+    <string name="action_stop">Stop</string>
+
+    <!-- Sections -->
+    <string name="section_output">Bluetooth output</string>
+    <string name="section_permissions">Permissions</string>
+    <string name="section_level">Voice level</string>
+    <string name="section_session">Session</string>
+    <string name="section_warning">Before you speak</string>
+    <string name="section_diagnostics">Diagnostics</string>
+
+    <!-- Output -->
+    <string name="no_bluetooth_output">No Bluetooth media speaker is connected. Pair and connect one in Bluetooth settings, then return here.</string>
+    <string name="connected_candidates">Connected speakers</string>
+    <string name="actual_output">Actual output:</string>
+    <string name="actual_input">Actual input:</string>
+    <string name="not_streaming">Not streaming</string>
+    <string name="route_check">Route check:</string>
+    <string name="route_verified">Verified</string>
+    <string name="route_pending">Waiting for confirmation (output muted)</string>
+    <string name="action_bluetooth_settings">Open Bluetooth settings</string>
+    <string name="device_unnamed">Unnamed device</string>
+    <string name="kind_a2dp">Bluetooth A2DP</string>
+    <string name="kind_ble_speaker">BLE Audio speaker (best effort)</string>
+    <string name="kind_ble_headset">BLE Audio headset (best effort)</string>
+    <string name="kind_sco">Bluetooth SCO</string>
+    <string name="kind_builtin_mic">Built-in microphone</string>
+    <string name="kind_builtin_speaker">Phone speaker</string>
+    <string name="kind_earpiece">Phone earpiece</string>
+    <string name="kind_wired">Wired</string>
+    <string name="kind_usb">USB</string>
+    <string name="kind_other">Other</string>
+
+    <!-- Permissions -->
+    <string name="mic_permission">Microphone:</string>
+    <string name="permission_granted">Granted</string>
+    <string name="permission_not_granted">Not granted. You will be asked when you tap Start.</string>
+    <string name="permission_permanently_denied">Denied. Enable it in app settings.</string>
+    <string name="mic_rationale">The microphone is needed to capture your voice live. Audio is never recorded or saved, and nothing leaves this phone except to your Bluetooth speaker.</string>
+    <string name="action_app_settings">Open app settings</string>
+    <string name="notifications_denied">Notifications are off. The microphone still works, but the Stop control in the notification may be hidden.</string>
+
+    <!-- Start/Stop -->
+    <string name="action_start_mic">Start microphone</string>
+    <string name="action_stop_mic">Stop microphone</string>
+    <string name="session_state">Status: %1$s</string>
+    <string name="state_idle">Idle</string>
+    <string name="state_starting">Starting (output muted until routes are confirmed)</string>
+    <string name="state_streaming">Live</string>
+    <string name="state_stopping">Stopping</string>
+    <string name="state_error">Stopped with an error</string>
+
+    <!-- Level / gain -->
+    <string name="meter_content_description">Voice level: %1$d%%</string>
+    <string name="meter_note">Relative level (RMS), not calibrated loudness.</string>
+    <string name="gain_label">Voice gain: %1$s</string>
+    <string name="gain_content_description">Voice gain %1$s</string>
+    <string name="gain_note">Adjusts your voice only. It does not change music or system volume.</string>
+
+    <!-- Session -->
+    <string name="music_hint">Music hint:</string>
+    <string name="music_hint_none">Not sampled yet</string>
+    <string name="music_hint_active">Music seemed active on this phone at %1$s (hint only)</string>
+    <string name="music_hint_inactive">No music detected on this phone at %1$s (hint only)</string>
+    <string name="music_hint_unavailable">Unavailable at %1$s</string>
+    <string name="focus_status">Audio focus:</string>
+    <string name="focus_not_requested">Not requested</string>
+    <string name="focus_requested">Requested (transient, may duck)</string>
+    <string name="focus_granted">Granted (transient, may duck)</string>
+    <string name="focus_denied">Denied</string>
+    <string name="focus_lost">Lost</string>
+    <string name="focus_released">Released</string>
+    <string name="ducking_note">Other apps decide whether to lower, pause, or ignore their music. This app cannot confirm what they did, and cannot control music from another phone, radio, or the speaker itself.</string>
+
+    <!-- Warning -->
+    <string name="latency_warning">Bluetooth adds delay, often a few hundred milliseconds. Keep the phone away from the speaker and start at a low volume to avoid feedback howl. Stop immediately if feedback occurs.</string>
+
+    <!-- Diagnostics -->
+    <string name="action_show_diagnostics">Show diagnostics</string>
+    <string name="action_hide_diagnostics">Hide diagnostics</string>
+    <string name="not_available">n/a</string>
+    <string name="diag_format">Format:</string>
+    <string name="diag_buffers">Buffers:</string>
+    <string name="diag_buffers_value">record %1$d/%2$d B (min), track %3$d/%4$d B (min), chunk size (frames): %5$d</string>
+    <string name="diag_preferred">Preferred device accepted:</string>
+    <string name="diag_selected_type">Selected output type:</string>
+    <string name="diag_actual_type">Actual output type:</string>
+    <string name="diag_underruns">Underruns:</string>
+    <string name="diag_errors">I/O errors:</string>
+    <string name="diag_clipped">Clipped samples:</string>
+    <string name="diag_frames">Frames streamed:</string>
+    <string name="diag_focus_transitions">Focus transitions</string>
+
+    <!-- Errors -->
+    <string name="error_title">Microphone stopped</string>
+    <string name="error_no_auto_restart">The microphone will not restart by itself. Fix the issue, then tap Start.</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="error_no_output">The selected Bluetooth speaker is not connected. Connect it in Bluetooth settings.</string>
+    <string name="error_permission">Microphone permission is required. Grant it and tap Start again.</string>
+    <string name="error_focus_denied">Android did not grant audio focus (for example during a phone call). Try again when other audio has finished.</string>
+    <string name="error_focus_lost">Another app took audio focus (for example a call or a media app). The microphone was stopped.</string>
+    <string name="error_focus_lost_duck">Another app asked to play over this session, so the microphone was stopped.</string>
+    <string name="error_route_lost">The Bluetooth speaker disconnected. The microphone was stopped so audio would not play through the phone.</string>
+    <string name="error_route_unexpected">The audio route changed (%1$s). The microphone was stopped.</string>
+    <string name="error_route_unverified">The audio route could not be confirmed (%1$s). No voice was played. Check the speaker connection.</string>
+    <string name="error_capture">The microphone could not be opened (%1$s). Another app may be using it.</string>
+    <string name="error_playback">Audio playback could not be started (%1$s).</string>
+    <string name="error_worker">The audio stream failed (%1$s).</string>
+    <string name="error_service_destroyed">The microphone service was stopped by the system.</string>
+    <string name="error_service_blocked">Android did not allow the microphone service to start (%1$s). Keep the app open and try again.</string>
+    <string name="mismatch_output_not_bt">output is not Bluetooth</string>
+    <string name="mismatch_output_other">output is a different Bluetooth device</string>
+    <string name="mismatch_input">input is not the built-in microphone</string>
+    <string name="mismatch_unknown">route not reported</string>
+</resources>
